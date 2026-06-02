@@ -20,7 +20,7 @@ from app.utils.path_util import PROJECT_ROOT
 
 app = FastAPI(
     title="query server",
-    description="掌柜智库查询服务"
+    description="智能文档处理问答系统"
 )
 app.add_middleware(
     CORSMiddleware,
